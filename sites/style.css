@@ -1,0 +1,40 @@
+* {
+    margin: 5;
+    padding: 5;
+    box-sizing: border-box; 
+
+}
+
+body {
+    background-color: #000000;
+    color: #eeff00e1;
+    font-family: Verdana;
+    
+    a {
+        text-decoration: none;
+        font-size: 1.2em;
+        font-weight: bold;
+        padding: 0.5em;
+    }
+
+    a:link {
+        color: #666666
+    }
+    
+    a:hover {
+        color: #eeff00e1
+    }
+
+    a:active {
+        color: #515151
+    }
+
+header {
+    padding: 2rem;
+    background-color: #3C3C3C
+}
+
+img.middle {
+    vertical-align: middle; 
+}
+}
